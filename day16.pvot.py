@@ -32,4 +32,4 @@ print(pivot_swapped)
 # 4. Pivot Table using a different aggregation (Mean instead of Sum)
 print("\n--- Pivot Table: Average Sales by City and Product ---")
 pivot_mean = df.pivot_table(values="Sales", index="City", columns="Product", aggfunc="mean")
-print(pivot_mean)
+print(pivot_mean)day
